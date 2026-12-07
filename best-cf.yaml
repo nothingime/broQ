@@ -4,9 +4,9 @@ mode: rule
 log-level: info
 test-url: 'http://www.gstatic.com/generate_204'
 proxies:
-- name: "齐哥优选-2026.12.07-03:52:30-1_1"
+- name: "齐哥优选-2026.12.07-11:58:42-2_1"
   type: vless
-  server: 38.165.64.144
+  server: 96.9.228.216
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -24,9 +24,9 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_1-T"
+- name: "齐哥优选-2026.12.07-11:58:42-2_1-T"
   type: trojan
-  server: 38.165.64.144
+  server: 96.9.228.216
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -45,9 +45,9 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_2"
+- name: "齐哥优选-2026.12.07-11:58:42-2_2"
   type: vless
-  server: 166.88.33.147
+  server: 96.9.228.241
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -65,9 +65,9 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_2-T"
+- name: "齐哥优选-2026.12.07-11:58:42-2_2-T"
   type: trojan
-  server: 166.88.33.147
+  server: 96.9.228.241
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -86,9 +86,9 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_3"
+- name: "齐哥优选-2026.12.07-11:58:42-2_3"
   type: vless
-  server: 166.88.33.157
+  server: 185.132.125.163
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -106,9 +106,9 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_3-T"
+- name: "齐哥优选-2026.12.07-11:58:42-2_3-T"
   type: trojan
-  server: 166.88.33.157
+  server: 185.132.125.163
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -127,9 +127,9 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_4"
+- name: "齐哥优选-2026.12.07-11:58:42-2_4"
   type: vless
-  server: 68.178.203.190
+  server: 103.219.195.65
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -147,9 +147,9 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_4-T"
+- name: "齐哥优选-2026.12.07-11:58:42-2_4-T"
   type: trojan
-  server: 68.178.203.190
+  server: 103.219.195.65
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -168,9 +168,9 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_5"
+- name: "齐哥优选-2026.12.07-11:58:42-2_5"
   type: vless
-  server: 141.98.41.45
+  server: 172.93.188.144
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -188,871 +188,10 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_5-T"
+- name: "齐哥优选-2026.12.07-11:58:42-2_5-T"
   type: trojan
-  server: 141.98.41.45
+  server: 172.93.188.144
   port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_6"
-  type: vless
-  server: 141.98.41.70
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_6-T"
-  type: trojan
-  server: 141.98.41.70
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_7"
-  type: vless
-  server: 108.61.217.45
-  port: 8443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_7-T"
-  type: trojan
-  server: 108.61.217.45
-  port: 8443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_8"
-  type: vless
-  server: 205.186.76.141
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_8-T"
-  type: trojan
-  server: 205.186.76.141
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_9"
-  type: vless
-  server: 141.98.41.28
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_9-T"
-  type: trojan
-  server: 141.98.41.28
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_10"
-  type: vless
-  server: 45.32.92.53
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_10-T"
-  type: trojan
-  server: 45.32.92.53
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_11"
-  type: vless
-  server: 205.186.76.227
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_11-T"
-  type: trojan
-  server: 205.186.76.227
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_12"
-  type: vless
-  server: 178.83.203.218
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_12-T"
-  type: trojan
-  server: 178.83.203.218
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_13"
-  type: vless
-  server: 68.68.32.120
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_13-T"
-  type: trojan
-  server: 68.68.32.120
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_14"
-  type: vless
-  server: 144.225.6.103
-  port: 8443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_14-T"
-  type: trojan
-  server: 144.225.6.103
-  port: 8443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_15"
-  type: vless
-  server: 141.98.41.80
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_15-T"
-  type: trojan
-  server: 141.98.41.80
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_16"
-  type: vless
-  server: 68.23.85.106
-  port: 8443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_16-T"
-  type: trojan
-  server: 68.23.85.106
-  port: 8443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_17"
-  type: vless
-  server: 152.53.31.224
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_17-T"
-  type: trojan
-  server: 152.53.31.224
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_18"
-  type: vless
-  server: 5.253.38.190
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_18-T"
-  type: trojan
-  server: 5.253.38.190
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_19"
-  type: vless
-  server: 45.32.73.12
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_19-T"
-  type: trojan
-  server: 45.32.73.12
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_20"
-  type: vless
-  server: 141.98.41.29
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_20-T"
-  type: trojan
-  server: 141.98.41.29
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_21"
-  type: vless
-  server: 144.225.6.25
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_21-T"
-  type: trojan
-  server: 144.225.6.25
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_22"
-  type: vless
-  server: 143.198.31.221
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_22-T"
-  type: trojan
-  server: 143.198.31.221
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_23"
-  type: vless
-  server: 104.194.79.122
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_23-T"
-  type: trojan
-  server: 104.194.79.122
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_24"
-  type: vless
-  server: 45.63.37.196
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_24-T"
-  type: trojan
-  server: 45.63.37.196
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_25"
-  type: vless
-  server: 85.155.178.40
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_25-T"
-  type: trojan
-  server: 85.155.178.40
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_26"
-  type: vless
-  server: 178.156.150.121
-  port: 8443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-2026.12.07-03:52:30-1_26-T"
-  type: trojan
-  server: 178.156.150.121
-  port: 8443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
   udp: true
@@ -1074,113 +213,29 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - "齐哥优选-2026.12.07-03:52:30-1_1"
-  - "齐哥优选-2026.12.07-03:52:30-1_1-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_2"
-  - "齐哥优选-2026.12.07-03:52:30-1_2-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_3"
-  - "齐哥优选-2026.12.07-03:52:30-1_3-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_4"
-  - "齐哥优选-2026.12.07-03:52:30-1_4-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_5"
-  - "齐哥优选-2026.12.07-03:52:30-1_5-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_6"
-  - "齐哥优选-2026.12.07-03:52:30-1_6-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_7"
-  - "齐哥优选-2026.12.07-03:52:30-1_7-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_8"
-  - "齐哥优选-2026.12.07-03:52:30-1_8-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_9"
-  - "齐哥优选-2026.12.07-03:52:30-1_9-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_10"
-  - "齐哥优选-2026.12.07-03:52:30-1_10-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_11"
-  - "齐哥优选-2026.12.07-03:52:30-1_11-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_12"
-  - "齐哥优选-2026.12.07-03:52:30-1_12-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_13"
-  - "齐哥优选-2026.12.07-03:52:30-1_13-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_14"
-  - "齐哥优选-2026.12.07-03:52:30-1_14-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_15"
-  - "齐哥优选-2026.12.07-03:52:30-1_15-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_16"
-  - "齐哥优选-2026.12.07-03:52:30-1_16-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_17"
-  - "齐哥优选-2026.12.07-03:52:30-1_17-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_18"
-  - "齐哥优选-2026.12.07-03:52:30-1_18-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_19"
-  - "齐哥优选-2026.12.07-03:52:30-1_19-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_20"
-  - "齐哥优选-2026.12.07-03:52:30-1_20-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_21"
-  - "齐哥优选-2026.12.07-03:52:30-1_21-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_22"
-  - "齐哥优选-2026.12.07-03:52:30-1_22-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_23"
-  - "齐哥优选-2026.12.07-03:52:30-1_23-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_24"
-  - "齐哥优选-2026.12.07-03:52:30-1_24-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_25"
-  - "齐哥优选-2026.12.07-03:52:30-1_25-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_26"
-  - "齐哥优选-2026.12.07-03:52:30-1_26-T"
+  - "齐哥优选-2026.12.07-11:58:42-2_1"
+  - "齐哥优选-2026.12.07-11:58:42-2_1-T"
+  - "齐哥优选-2026.12.07-11:58:42-2_2"
+  - "齐哥优选-2026.12.07-11:58:42-2_2-T"
+  - "齐哥优选-2026.12.07-11:58:42-2_3"
+  - "齐哥优选-2026.12.07-11:58:42-2_3-T"
+  - "齐哥优选-2026.12.07-11:58:42-2_4"
+  - "齐哥优选-2026.12.07-11:58:42-2_4-T"
+  - "齐哥优选-2026.12.07-11:58:42-2_5"
+  - "齐哥优选-2026.12.07-11:58:42-2_5-T"
 - name: 自动优选
   type: url-test
   proxies:
-  - "齐哥优选-2026.12.07-03:52:30-1_1"
-  - "齐哥优选-2026.12.07-03:52:30-1_1-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_2"
-  - "齐哥优选-2026.12.07-03:52:30-1_2-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_3"
-  - "齐哥优选-2026.12.07-03:52:30-1_3-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_4"
-  - "齐哥优选-2026.12.07-03:52:30-1_4-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_5"
-  - "齐哥优选-2026.12.07-03:52:30-1_5-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_6"
-  - "齐哥优选-2026.12.07-03:52:30-1_6-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_7"
-  - "齐哥优选-2026.12.07-03:52:30-1_7-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_8"
-  - "齐哥优选-2026.12.07-03:52:30-1_8-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_9"
-  - "齐哥优选-2026.12.07-03:52:30-1_9-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_10"
-  - "齐哥优选-2026.12.07-03:52:30-1_10-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_11"
-  - "齐哥优选-2026.12.07-03:52:30-1_11-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_12"
-  - "齐哥优选-2026.12.07-03:52:30-1_12-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_13"
-  - "齐哥优选-2026.12.07-03:52:30-1_13-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_14"
-  - "齐哥优选-2026.12.07-03:52:30-1_14-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_15"
-  - "齐哥优选-2026.12.07-03:52:30-1_15-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_16"
-  - "齐哥优选-2026.12.07-03:52:30-1_16-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_17"
-  - "齐哥优选-2026.12.07-03:52:30-1_17-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_18"
-  - "齐哥优选-2026.12.07-03:52:30-1_18-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_19"
-  - "齐哥优选-2026.12.07-03:52:30-1_19-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_20"
-  - "齐哥优选-2026.12.07-03:52:30-1_20-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_21"
-  - "齐哥优选-2026.12.07-03:52:30-1_21-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_22"
-  - "齐哥优选-2026.12.07-03:52:30-1_22-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_23"
-  - "齐哥优选-2026.12.07-03:52:30-1_23-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_24"
-  - "齐哥优选-2026.12.07-03:52:30-1_24-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_25"
-  - "齐哥优选-2026.12.07-03:52:30-1_25-T"
-  - "齐哥优选-2026.12.07-03:52:30-1_26"
-  - "齐哥优选-2026.12.07-03:52:30-1_26-T"
+  - "齐哥优选-2026.12.07-11:58:42-2_1"
+  - "齐哥优选-2026.12.07-11:58:42-2_1-T"
+  - "齐哥优选-2026.12.07-11:58:42-2_2"
+  - "齐哥优选-2026.12.07-11:58:42-2_2-T"
+  - "齐哥优选-2026.12.07-11:58:42-2_3"
+  - "齐哥优选-2026.12.07-11:58:42-2_3-T"
+  - "齐哥优选-2026.12.07-11:58:42-2_4"
+  - "齐哥优选-2026.12.07-11:58:42-2_4-T"
+  - "齐哥优选-2026.12.07-11:58:42-2_5"
+  - "齐哥优选-2026.12.07-11:58:42-2_5-T"
   url: 'http://www.gstatic.com/generate_204'
   interval: 300
 rules:
