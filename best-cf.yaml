@@ -6,7 +6,7 @@ test-url: 'http://www.gstatic.com/generate_204'
 proxies:
 - name: "US-2026.12.17-1"
   type: vless
-  server: 35.239.174.101
+  server: 172.212.108.47
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -26,7 +26,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-1-T"
   type: trojan
-  server: 35.239.174.101
+  server: 172.212.108.47
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -47,7 +47,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-2"
   type: vless
-  server: 172.212.108.47
+  server: 204.44.74.241
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -67,7 +67,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-2-T"
   type: trojan
-  server: 172.212.108.47
+  server: 204.44.74.241
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -88,7 +88,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-3"
   type: vless
-  server: 20.39.37.65
+  server: 20.106.211.232
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -108,7 +108,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-3-T"
   type: trojan
-  server: 20.39.37.65
+  server: 20.106.211.232
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -129,7 +129,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-4"
   type: vless
-  server: 34.132.50.119
+  server: 35.239.174.101
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -149,7 +149,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-4-T"
   type: trojan
-  server: 34.132.50.119
+  server: 35.239.174.101
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -170,7 +170,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-5"
   type: vless
-  server: 34.136.112.104
+  server: 20.39.37.65
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -190,7 +190,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-5-T"
   type: trojan
-  server: 34.136.112.104
+  server: 20.39.37.65
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -211,7 +211,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-6"
   type: vless
-  server: 20.106.211.232
+  server: 64.181.247.243
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -231,7 +231,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-6-T"
   type: trojan
-  server: 20.106.211.232
+  server: 64.181.247.243
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -252,7 +252,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-7"
   type: vless
-  server: 64.181.247.243
+  server: 138.124.123.201
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -272,7 +272,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-7-T"
   type: trojan
-  server: 64.181.247.243
+  server: 138.124.123.201
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -293,7 +293,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-8"
   type: vless
-  server: 204.44.74.241
+  server: 165.22.32.120
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -313,7 +313,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-8-T"
   type: trojan
-  server: 204.44.74.241
+  server: 165.22.32.120
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -334,7 +334,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-9"
   type: vless
-  server: 165.22.32.120
+  server: 129.159.84.71
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -354,7 +354,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-9-T"
   type: trojan
-  server: 165.22.32.120
+  server: 129.159.84.71
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -375,7 +375,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-10"
   type: vless
-  server: 138.124.123.201
+  server: 34.136.112.104
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -395,7 +395,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-10-T"
   type: trojan
-  server: 138.124.123.201
+  server: 34.136.112.104
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -416,7 +416,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-11"
   type: vless
-  server: 129.159.84.71
+  server: 34.132.50.119
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -436,7 +436,7 @@ proxies:
       Host: net.learnnce.ccwu.cc
 - name: "US-2026.12.17-11-T"
   type: trojan
-  server: 129.159.84.71
+  server: 34.132.50.119
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -537,9 +537,9 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-1"
+- name: "US-2026.12.17-14"
   type: vless
-  server: 57.128.182.21
+  server: 176.119.141.154
   port: 443
   uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -557,788 +557,9 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-1-T"
+- name: "US-2026.12.17-14-T"
   type: trojan
-  server: 57.128.182.21
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-2"
-  type: vless
-  server: 172.166.113.27
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-2-T"
-  type: trojan
-  server: 172.166.113.27
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-3"
-  type: vless
-  server: 57.128.183.108
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-3-T"
-  type: trojan
-  server: 57.128.183.108
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-4"
-  type: vless
-  server: 57.128.183.82
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-4-T"
-  type: trojan
-  server: 57.128.183.82
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-5"
-  type: vless
-  server: 57.128.183.138
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-5-T"
-  type: trojan
-  server: 57.128.183.138
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-6"
-  type: vless
-  server: 57.128.179.189
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-6-T"
-  type: trojan
-  server: 57.128.179.189
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-7"
-  type: vless
-  server: 57.128.183.59
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-7-T"
-  type: trojan
-  server: 57.128.183.59
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-8"
-  type: vless
-  server: 57.128.183.133
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-8-T"
-  type: trojan
-  server: 57.128.183.133
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-9"
-  type: vless
-  server: 57.128.183.248
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-9-T"
-  type: trojan
-  server: 57.128.183.248
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-10"
-  type: vless
-  server: 143.20.165.183
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-10-T"
-  type: trojan
-  server: 143.20.165.183
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-11"
-  type: vless
-  server: 57.128.181.125
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-11-T"
-  type: trojan
-  server: 57.128.181.125
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-12"
-  type: vless
-  server: 57.128.182.61
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-12-T"
-  type: trojan
-  server: 57.128.182.61
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-13"
-  type: vless
-  server: 57.128.180.98
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-13-T"
-  type: trojan
-  server: 57.128.180.98
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-14"
-  type: vless
-  server: 57.128.179.254
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-14-T"
-  type: trojan
-  server: 57.128.179.254
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-15"
-  type: vless
-  server: 57.128.177.172
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-15-T"
-  type: trojan
-  server: 57.128.177.172
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-16"
-  type: vless
-  server: 57.128.181.14
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-16-T"
-  type: trojan
-  server: 57.128.181.14
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-17"
-  type: vless
-  server: 57.128.181.219
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-17-T"
-  type: trojan
-  server: 57.128.181.219
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-18"
-  type: vless
-  server: 172.187.200.28
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-18-T"
-  type: trojan
-  server: 172.187.200.28
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-19"
-  type: vless
-  server: 178.62.81.173
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-19-T"
-  type: trojan
-  server: 178.62.81.173
-  port: 443
-  password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  sni: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-20"
-  type: vless
-  server: 57.128.177.198
-  port: 443
-  uuid: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
-  network: ws
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  servername: net.learnnce.ccwu.cc
-  client-fingerprint: chrome
-  ech-opts:
-    enable: true
-    query-server-name: cloudflare-ech.com
-  ws-opts:
-    path: "/cfnext"
-    headers:
-      Host: net.learnnce.ccwu.cc
-- name: "UK-2026.12.17-20-T"
-  type: trojan
-  server: 57.128.177.198
+  server: 176.119.141.154
   port: 443
   password: 42ad1830-8e65-4a92-abaa-2a3f8a4d6669
   network: ws
@@ -1387,46 +608,8 @@ proxy-groups:
   - "US-2026.12.17-12-T"
   - "US-2026.12.17-13"
   - "US-2026.12.17-13-T"
-  - "UK-2026.12.17-1"
-  - "UK-2026.12.17-1-T"
-  - "UK-2026.12.17-2"
-  - "UK-2026.12.17-2-T"
-  - "UK-2026.12.17-3"
-  - "UK-2026.12.17-3-T"
-  - "UK-2026.12.17-4"
-  - "UK-2026.12.17-4-T"
-  - "UK-2026.12.17-5"
-  - "UK-2026.12.17-5-T"
-  - "UK-2026.12.17-6"
-  - "UK-2026.12.17-6-T"
-  - "UK-2026.12.17-7"
-  - "UK-2026.12.17-7-T"
-  - "UK-2026.12.17-8"
-  - "UK-2026.12.17-8-T"
-  - "UK-2026.12.17-9"
-  - "UK-2026.12.17-9-T"
-  - "UK-2026.12.17-10"
-  - "UK-2026.12.17-10-T"
-  - "UK-2026.12.17-11"
-  - "UK-2026.12.17-11-T"
-  - "UK-2026.12.17-12"
-  - "UK-2026.12.17-12-T"
-  - "UK-2026.12.17-13"
-  - "UK-2026.12.17-13-T"
-  - "UK-2026.12.17-14"
-  - "UK-2026.12.17-14-T"
-  - "UK-2026.12.17-15"
-  - "UK-2026.12.17-15-T"
-  - "UK-2026.12.17-16"
-  - "UK-2026.12.17-16-T"
-  - "UK-2026.12.17-17"
-  - "UK-2026.12.17-17-T"
-  - "UK-2026.12.17-18"
-  - "UK-2026.12.17-18-T"
-  - "UK-2026.12.17-19"
-  - "UK-2026.12.17-19-T"
-  - "UK-2026.12.17-20"
-  - "UK-2026.12.17-20-T"
+  - "US-2026.12.17-14"
+  - "US-2026.12.17-14-T"
 - name: 自动优选
   type: url-test
   proxies:
@@ -1456,46 +639,8 @@ proxy-groups:
   - "US-2026.12.17-12-T"
   - "US-2026.12.17-13"
   - "US-2026.12.17-13-T"
-  - "UK-2026.12.17-1"
-  - "UK-2026.12.17-1-T"
-  - "UK-2026.12.17-2"
-  - "UK-2026.12.17-2-T"
-  - "UK-2026.12.17-3"
-  - "UK-2026.12.17-3-T"
-  - "UK-2026.12.17-4"
-  - "UK-2026.12.17-4-T"
-  - "UK-2026.12.17-5"
-  - "UK-2026.12.17-5-T"
-  - "UK-2026.12.17-6"
-  - "UK-2026.12.17-6-T"
-  - "UK-2026.12.17-7"
-  - "UK-2026.12.17-7-T"
-  - "UK-2026.12.17-8"
-  - "UK-2026.12.17-8-T"
-  - "UK-2026.12.17-9"
-  - "UK-2026.12.17-9-T"
-  - "UK-2026.12.17-10"
-  - "UK-2026.12.17-10-T"
-  - "UK-2026.12.17-11"
-  - "UK-2026.12.17-11-T"
-  - "UK-2026.12.17-12"
-  - "UK-2026.12.17-12-T"
-  - "UK-2026.12.17-13"
-  - "UK-2026.12.17-13-T"
-  - "UK-2026.12.17-14"
-  - "UK-2026.12.17-14-T"
-  - "UK-2026.12.17-15"
-  - "UK-2026.12.17-15-T"
-  - "UK-2026.12.17-16"
-  - "UK-2026.12.17-16-T"
-  - "UK-2026.12.17-17"
-  - "UK-2026.12.17-17-T"
-  - "UK-2026.12.17-18"
-  - "UK-2026.12.17-18-T"
-  - "UK-2026.12.17-19"
-  - "UK-2026.12.17-19-T"
-  - "UK-2026.12.17-20"
-  - "UK-2026.12.17-20-T"
+  - "US-2026.12.17-14"
+  - "US-2026.12.17-14-T"
   url: 'http://www.gstatic.com/generate_204'
   interval: 300
 rules:
