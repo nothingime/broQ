@@ -4,7 +4,7 @@ mode: rule
 log-level: info
 test-url: 'http://www.gstatic.com/generate_204'
 proxies:
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_1"
+- name: "US-2026.12.17-1"
   type: vless
   server: 35.239.174.101
   port: 443
@@ -24,7 +24,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_1-T"
+- name: "US-2026.12.17-1-T"
   type: trojan
   server: 35.239.174.101
   port: 443
@@ -45,7 +45,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_2"
+- name: "US-2026.12.17-2"
   type: vless
   server: 172.212.108.47
   port: 443
@@ -65,7 +65,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_2-T"
+- name: "US-2026.12.17-2-T"
   type: trojan
   server: 172.212.108.47
   port: 443
@@ -86,7 +86,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_3"
+- name: "US-2026.12.17-3"
   type: vless
   server: 20.39.37.65
   port: 443
@@ -106,7 +106,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_3-T"
+- name: "US-2026.12.17-3-T"
   type: trojan
   server: 20.39.37.65
   port: 443
@@ -127,7 +127,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_4"
+- name: "US-2026.12.17-4"
   type: vless
   server: 34.132.50.119
   port: 443
@@ -147,7 +147,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_4-T"
+- name: "US-2026.12.17-4-T"
   type: trojan
   server: 34.132.50.119
   port: 443
@@ -168,7 +168,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_5"
+- name: "US-2026.12.17-5"
   type: vless
   server: 34.136.112.104
   port: 443
@@ -188,7 +188,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_5-T"
+- name: "US-2026.12.17-5-T"
   type: trojan
   server: 34.136.112.104
   port: 443
@@ -209,7 +209,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_6"
+- name: "US-2026.12.17-6"
   type: vless
   server: 20.106.211.232
   port: 443
@@ -229,7 +229,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_6-T"
+- name: "US-2026.12.17-6-T"
   type: trojan
   server: 20.106.211.232
   port: 443
@@ -250,7 +250,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_7"
+- name: "US-2026.12.17-7"
   type: vless
   server: 64.181.247.243
   port: 443
@@ -270,7 +270,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_7-T"
+- name: "US-2026.12.17-7-T"
   type: trojan
   server: 64.181.247.243
   port: 443
@@ -291,7 +291,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_8"
+- name: "US-2026.12.17-8"
   type: vless
   server: 204.44.74.241
   port: 443
@@ -311,7 +311,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_8-T"
+- name: "US-2026.12.17-8-T"
   type: trojan
   server: 204.44.74.241
   port: 443
@@ -332,7 +332,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_9"
+- name: "US-2026.12.17-9"
   type: vless
   server: 165.22.32.120
   port: 443
@@ -352,7 +352,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_9-T"
+- name: "US-2026.12.17-9-T"
   type: trojan
   server: 165.22.32.120
   port: 443
@@ -373,7 +373,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_10"
+- name: "US-2026.12.17-10"
   type: vless
   server: 138.124.123.201
   port: 443
@@ -393,7 +393,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_10-T"
+- name: "US-2026.12.17-10-T"
   type: trojan
   server: 138.124.123.201
   port: 443
@@ -414,7 +414,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_11"
+- name: "US-2026.12.17-11"
   type: vless
   server: 129.159.84.71
   port: 443
@@ -434,7 +434,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_11-T"
+- name: "US-2026.12.17-11-T"
   type: trojan
   server: 129.159.84.71
   port: 443
@@ -455,7 +455,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_12"
+- name: "US-2026.12.17-12"
   type: vless
   server: 172.245.246.110
   port: 443
@@ -475,7 +475,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_12-T"
+- name: "US-2026.12.17-12-T"
   type: trojan
   server: 172.245.246.110
   port: 443
@@ -496,7 +496,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_13"
+- name: "US-2026.12.17-13"
   type: vless
   server: 40.160.239.172
   port: 443
@@ -516,7 +516,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-US-2026.12.17-11:18:24-1_13-T"
+- name: "US-2026.12.17-13-T"
   type: trojan
   server: 40.160.239.172
   port: 443
@@ -537,7 +537,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_14"
+- name: "UK-2026.12.17-1"
   type: vless
   server: 57.128.182.21
   port: 443
@@ -557,7 +557,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_14-T"
+- name: "UK-2026.12.17-1-T"
   type: trojan
   server: 57.128.182.21
   port: 443
@@ -578,7 +578,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_15"
+- name: "UK-2026.12.17-2"
   type: vless
   server: 172.166.113.27
   port: 443
@@ -598,7 +598,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_15-T"
+- name: "UK-2026.12.17-2-T"
   type: trojan
   server: 172.166.113.27
   port: 443
@@ -619,7 +619,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_16"
+- name: "UK-2026.12.17-3"
   type: vless
   server: 57.128.183.108
   port: 443
@@ -639,7 +639,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_16-T"
+- name: "UK-2026.12.17-3-T"
   type: trojan
   server: 57.128.183.108
   port: 443
@@ -660,7 +660,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_17"
+- name: "UK-2026.12.17-4"
   type: vless
   server: 57.128.183.82
   port: 443
@@ -680,7 +680,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_17-T"
+- name: "UK-2026.12.17-4-T"
   type: trojan
   server: 57.128.183.82
   port: 443
@@ -701,7 +701,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_18"
+- name: "UK-2026.12.17-5"
   type: vless
   server: 57.128.183.138
   port: 443
@@ -721,7 +721,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_18-T"
+- name: "UK-2026.12.17-5-T"
   type: trojan
   server: 57.128.183.138
   port: 443
@@ -742,7 +742,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_19"
+- name: "UK-2026.12.17-6"
   type: vless
   server: 57.128.179.189
   port: 443
@@ -762,7 +762,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_19-T"
+- name: "UK-2026.12.17-6-T"
   type: trojan
   server: 57.128.179.189
   port: 443
@@ -783,7 +783,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_20"
+- name: "UK-2026.12.17-7"
   type: vless
   server: 57.128.183.59
   port: 443
@@ -803,7 +803,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_20-T"
+- name: "UK-2026.12.17-7-T"
   type: trojan
   server: 57.128.183.59
   port: 443
@@ -824,7 +824,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_21"
+- name: "UK-2026.12.17-8"
   type: vless
   server: 57.128.183.133
   port: 443
@@ -844,7 +844,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_21-T"
+- name: "UK-2026.12.17-8-T"
   type: trojan
   server: 57.128.183.133
   port: 443
@@ -865,7 +865,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_22"
+- name: "UK-2026.12.17-9"
   type: vless
   server: 57.128.183.248
   port: 443
@@ -885,7 +885,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_22-T"
+- name: "UK-2026.12.17-9-T"
   type: trojan
   server: 57.128.183.248
   port: 443
@@ -906,7 +906,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_23"
+- name: "UK-2026.12.17-10"
   type: vless
   server: 143.20.165.183
   port: 443
@@ -926,7 +926,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_23-T"
+- name: "UK-2026.12.17-10-T"
   type: trojan
   server: 143.20.165.183
   port: 443
@@ -947,7 +947,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_24"
+- name: "UK-2026.12.17-11"
   type: vless
   server: 57.128.181.125
   port: 443
@@ -967,7 +967,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_24-T"
+- name: "UK-2026.12.17-11-T"
   type: trojan
   server: 57.128.181.125
   port: 443
@@ -988,7 +988,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_25"
+- name: "UK-2026.12.17-12"
   type: vless
   server: 57.128.182.61
   port: 443
@@ -1008,7 +1008,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_25-T"
+- name: "UK-2026.12.17-12-T"
   type: trojan
   server: 57.128.182.61
   port: 443
@@ -1029,7 +1029,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_26"
+- name: "UK-2026.12.17-13"
   type: vless
   server: 57.128.180.98
   port: 443
@@ -1049,7 +1049,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_26-T"
+- name: "UK-2026.12.17-13-T"
   type: trojan
   server: 57.128.180.98
   port: 443
@@ -1070,7 +1070,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_27"
+- name: "UK-2026.12.17-14"
   type: vless
   server: 57.128.179.254
   port: 443
@@ -1090,7 +1090,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_27-T"
+- name: "UK-2026.12.17-14-T"
   type: trojan
   server: 57.128.179.254
   port: 443
@@ -1111,7 +1111,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_28"
+- name: "UK-2026.12.17-15"
   type: vless
   server: 57.128.177.172
   port: 443
@@ -1131,7 +1131,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_28-T"
+- name: "UK-2026.12.17-15-T"
   type: trojan
   server: 57.128.177.172
   port: 443
@@ -1152,7 +1152,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_29"
+- name: "UK-2026.12.17-16"
   type: vless
   server: 57.128.181.14
   port: 443
@@ -1172,7 +1172,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_29-T"
+- name: "UK-2026.12.17-16-T"
   type: trojan
   server: 57.128.181.14
   port: 443
@@ -1193,7 +1193,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_30"
+- name: "UK-2026.12.17-17"
   type: vless
   server: 57.128.181.219
   port: 443
@@ -1213,7 +1213,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_30-T"
+- name: "UK-2026.12.17-17-T"
   type: trojan
   server: 57.128.181.219
   port: 443
@@ -1234,7 +1234,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_31"
+- name: "UK-2026.12.17-18"
   type: vless
   server: 172.187.200.28
   port: 443
@@ -1254,7 +1254,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_31-T"
+- name: "UK-2026.12.17-18-T"
   type: trojan
   server: 172.187.200.28
   port: 443
@@ -1275,7 +1275,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_32"
+- name: "UK-2026.12.17-19"
   type: vless
   server: 178.62.81.173
   port: 443
@@ -1295,7 +1295,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_32-T"
+- name: "UK-2026.12.17-19-T"
   type: trojan
   server: 178.62.81.173
   port: 443
@@ -1316,7 +1316,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_33"
+- name: "UK-2026.12.17-20"
   type: vless
   server: 57.128.177.198
   port: 443
@@ -1336,7 +1336,7 @@ proxies:
     path: "/cfnext"
     headers:
       Host: net.learnnce.ccwu.cc
-- name: "齐哥优选-UK-2026.12.17-11:18:24-1_33-T"
+- name: "UK-2026.12.17-20-T"
   type: trojan
   server: 57.128.177.198
   port: 443
@@ -1361,141 +1361,141 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
-  - "齐哥优选-US-2026.12.17-11:18:24-1_1"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_1-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_2"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_2-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_3"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_3-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_4"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_4-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_5"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_5-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_6"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_6-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_7"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_7-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_8"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_8-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_9"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_9-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_10"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_10-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_11"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_11-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_12"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_12-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_13"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_13-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_14"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_14-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_15"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_15-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_16"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_16-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_17"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_17-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_18"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_18-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_19"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_19-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_20"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_20-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_21"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_21-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_22"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_22-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_23"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_23-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_24"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_24-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_25"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_25-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_26"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_26-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_27"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_27-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_28"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_28-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_29"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_29-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_30"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_30-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_31"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_31-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_32"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_32-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_33"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_33-T"
+  - "US-2026.12.17-1"
+  - "US-2026.12.17-1-T"
+  - "US-2026.12.17-2"
+  - "US-2026.12.17-2-T"
+  - "US-2026.12.17-3"
+  - "US-2026.12.17-3-T"
+  - "US-2026.12.17-4"
+  - "US-2026.12.17-4-T"
+  - "US-2026.12.17-5"
+  - "US-2026.12.17-5-T"
+  - "US-2026.12.17-6"
+  - "US-2026.12.17-6-T"
+  - "US-2026.12.17-7"
+  - "US-2026.12.17-7-T"
+  - "US-2026.12.17-8"
+  - "US-2026.12.17-8-T"
+  - "US-2026.12.17-9"
+  - "US-2026.12.17-9-T"
+  - "US-2026.12.17-10"
+  - "US-2026.12.17-10-T"
+  - "US-2026.12.17-11"
+  - "US-2026.12.17-11-T"
+  - "US-2026.12.17-12"
+  - "US-2026.12.17-12-T"
+  - "US-2026.12.17-13"
+  - "US-2026.12.17-13-T"
+  - "UK-2026.12.17-1"
+  - "UK-2026.12.17-1-T"
+  - "UK-2026.12.17-2"
+  - "UK-2026.12.17-2-T"
+  - "UK-2026.12.17-3"
+  - "UK-2026.12.17-3-T"
+  - "UK-2026.12.17-4"
+  - "UK-2026.12.17-4-T"
+  - "UK-2026.12.17-5"
+  - "UK-2026.12.17-5-T"
+  - "UK-2026.12.17-6"
+  - "UK-2026.12.17-6-T"
+  - "UK-2026.12.17-7"
+  - "UK-2026.12.17-7-T"
+  - "UK-2026.12.17-8"
+  - "UK-2026.12.17-8-T"
+  - "UK-2026.12.17-9"
+  - "UK-2026.12.17-9-T"
+  - "UK-2026.12.17-10"
+  - "UK-2026.12.17-10-T"
+  - "UK-2026.12.17-11"
+  - "UK-2026.12.17-11-T"
+  - "UK-2026.12.17-12"
+  - "UK-2026.12.17-12-T"
+  - "UK-2026.12.17-13"
+  - "UK-2026.12.17-13-T"
+  - "UK-2026.12.17-14"
+  - "UK-2026.12.17-14-T"
+  - "UK-2026.12.17-15"
+  - "UK-2026.12.17-15-T"
+  - "UK-2026.12.17-16"
+  - "UK-2026.12.17-16-T"
+  - "UK-2026.12.17-17"
+  - "UK-2026.12.17-17-T"
+  - "UK-2026.12.17-18"
+  - "UK-2026.12.17-18-T"
+  - "UK-2026.12.17-19"
+  - "UK-2026.12.17-19-T"
+  - "UK-2026.12.17-20"
+  - "UK-2026.12.17-20-T"
 - name: 自动优选
   type: url-test
   proxies:
-  - "齐哥优选-US-2026.12.17-11:18:24-1_1"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_1-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_2"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_2-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_3"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_3-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_4"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_4-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_5"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_5-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_6"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_6-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_7"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_7-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_8"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_8-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_9"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_9-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_10"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_10-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_11"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_11-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_12"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_12-T"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_13"
-  - "齐哥优选-US-2026.12.17-11:18:24-1_13-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_14"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_14-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_15"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_15-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_16"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_16-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_17"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_17-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_18"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_18-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_19"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_19-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_20"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_20-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_21"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_21-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_22"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_22-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_23"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_23-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_24"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_24-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_25"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_25-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_26"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_26-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_27"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_27-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_28"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_28-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_29"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_29-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_30"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_30-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_31"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_31-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_32"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_32-T"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_33"
-  - "齐哥优选-UK-2026.12.17-11:18:24-1_33-T"
+  - "US-2026.12.17-1"
+  - "US-2026.12.17-1-T"
+  - "US-2026.12.17-2"
+  - "US-2026.12.17-2-T"
+  - "US-2026.12.17-3"
+  - "US-2026.12.17-3-T"
+  - "US-2026.12.17-4"
+  - "US-2026.12.17-4-T"
+  - "US-2026.12.17-5"
+  - "US-2026.12.17-5-T"
+  - "US-2026.12.17-6"
+  - "US-2026.12.17-6-T"
+  - "US-2026.12.17-7"
+  - "US-2026.12.17-7-T"
+  - "US-2026.12.17-8"
+  - "US-2026.12.17-8-T"
+  - "US-2026.12.17-9"
+  - "US-2026.12.17-9-T"
+  - "US-2026.12.17-10"
+  - "US-2026.12.17-10-T"
+  - "US-2026.12.17-11"
+  - "US-2026.12.17-11-T"
+  - "US-2026.12.17-12"
+  - "US-2026.12.17-12-T"
+  - "US-2026.12.17-13"
+  - "US-2026.12.17-13-T"
+  - "UK-2026.12.17-1"
+  - "UK-2026.12.17-1-T"
+  - "UK-2026.12.17-2"
+  - "UK-2026.12.17-2-T"
+  - "UK-2026.12.17-3"
+  - "UK-2026.12.17-3-T"
+  - "UK-2026.12.17-4"
+  - "UK-2026.12.17-4-T"
+  - "UK-2026.12.17-5"
+  - "UK-2026.12.17-5-T"
+  - "UK-2026.12.17-6"
+  - "UK-2026.12.17-6-T"
+  - "UK-2026.12.17-7"
+  - "UK-2026.12.17-7-T"
+  - "UK-2026.12.17-8"
+  - "UK-2026.12.17-8-T"
+  - "UK-2026.12.17-9"
+  - "UK-2026.12.17-9-T"
+  - "UK-2026.12.17-10"
+  - "UK-2026.12.17-10-T"
+  - "UK-2026.12.17-11"
+  - "UK-2026.12.17-11-T"
+  - "UK-2026.12.17-12"
+  - "UK-2026.12.17-12-T"
+  - "UK-2026.12.17-13"
+  - "UK-2026.12.17-13-T"
+  - "UK-2026.12.17-14"
+  - "UK-2026.12.17-14-T"
+  - "UK-2026.12.17-15"
+  - "UK-2026.12.17-15-T"
+  - "UK-2026.12.17-16"
+  - "UK-2026.12.17-16-T"
+  - "UK-2026.12.17-17"
+  - "UK-2026.12.17-17-T"
+  - "UK-2026.12.17-18"
+  - "UK-2026.12.17-18-T"
+  - "UK-2026.12.17-19"
+  - "UK-2026.12.17-19-T"
+  - "UK-2026.12.17-20"
+  - "UK-2026.12.17-20-T"
   url: 'http://www.gstatic.com/generate_204'
   interval: 300
 rules:
